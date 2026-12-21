@@ -1,0 +1,7 @@
+{
+  "name": "iliaff/a0_lite_herdr_plugin",
+  "title": "Herdr for A0 Lite",
+  "description": "Show A0 Lite in Herdr's agent sidebar and report when it is working or ready for input.",
+  "version": "0.1.0",
+  "a0lite": ">=0.16.1"
+}
